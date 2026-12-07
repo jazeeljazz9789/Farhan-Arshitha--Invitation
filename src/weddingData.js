@@ -73,18 +73,6 @@ export const WEDDING_CONFIG = {
         translation: "May Allah bless you, and shower His blessings upon you, and bring you together in goodness.",
         reference: "Wedlock Dua • Sunan Abi Dawud [2130]",
         label: "Wedlock Dua"
-      },
-      {
-        arabic: "لَمْ نَرَ لِلْمُتَحَابَّيْنِ مِثْلَ النِّكَاحِ",
-        translation: "There is nothing like marriage for two who love one another.",
-        reference: "Sunan Ibn Majah [1847]",
-        label: "Prophetic Sunnah"
-      },
-      {
-        arabic: "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ",
-        translation: "Our Lord! Grant us in our spouses the joy and comfort of our eyes.",
-        reference: "Surah Al-Furqan [25:74]",
-        label: "Blessed Dua"
       }
     ]
   },

@@ -19,7 +19,13 @@ export default function IslamicVerses() {
           </h2>
         </FadeIn>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12 max-w-4xl mx-auto">
+        <div
+          className={
+            quotes.length === 1
+              ? "max-w-2xl mx-auto"
+              : "grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12 max-w-4xl mx-auto"
+          }
+        >
           {quotes.map((quote, idx) => (
             <FadeIn key={idx} delay={200 + 150 * idx}>
               <div className="text-center flex flex-col items-center justify-between py-2 sm:py-4">
