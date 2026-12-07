@@ -4,7 +4,7 @@ import FadeIn from './FadeIn';
 import { WEDDING_CONFIG } from '../weddingData';
 
 export default function EventsSection() {
-  const { event, islamicText, family } = WEDDING_CONFIG;
+  const { event } = WEDDING_CONFIG;
 
   return (
     <section id="events" className="relative w-full py-20 px-4 sm:px-6 text-[#29251F] overflow-hidden">
@@ -101,21 +101,6 @@ export default function EventsSection() {
                   </div>
                 </div>
               </div>
-            </div>
-          </FadeIn>
-
-          {/* Wedlock Dua Card */}
-          <FadeIn delay={300}>
-            <div className="p-6 sm:p-8 rounded-3xl bg-black/50 border border-white/15 backdrop-blur-md text-center">
-              <span className="font-sans text-[11px] uppercase tracking-[0.25em] text-[#B89B63] font-semibold block mb-3">
-                Wedlock Dua
-              </span>
-              <p lang="ar" dir="rtl" className="font-amiri text-2xl sm:text-3xl text-white mb-2 leading-relaxed">
-                {islamicText.wedlockDua.arabic}
-              </p>
-              <p className="font-cormorant italic text-sm sm:text-base text-zinc-300 max-w-lg mx-auto">
-                “{islamicText.wedlockDua.translation}”
-              </p>
             </div>
           </FadeIn>
         </div>
