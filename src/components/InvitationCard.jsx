@@ -98,41 +98,6 @@ export default function InvitationCard() {
             </div>
           </div>
         </FadeIn>
-
-        {/* Quranic Blessing Quote (Surah Ar-Rum 30:21) */}
-        {islamicText.blessingQuote && (
-          <FadeIn
-            delay={350}
-            className="pt-8 sm:pt-10 border-t border-[#E5DCCB] max-w-3xl mx-auto flex flex-col items-center justify-center text-center"
-          >
-            <span className="font-sans text-xs sm:text-sm tracking-[0.25em] uppercase text-[#7A7366] font-semibold block mb-6 sm:mb-7 leading-normal text-center">
-              {islamicText.blessingQuote.reference}
-            </span>
-
-            <div
-              lang="ar"
-              dir="rtl"
-              className="font-amiri text-xl sm:text-2xl md:text-3xl lg:text-[34px] text-[#29251F] leading-[2.6] sm:leading-[2.8] md:leading-[3] font-normal text-center w-full px-2 space-y-3 sm:space-y-4"
-            >
-              {islamicText.blessingQuote.arabic.includes("وَجَعَلَ") ? (
-                <>
-                  <p className="block">
-                    {islamicText.blessingQuote.arabic.split("وَجَعَلَ")[0].trim()}
-                  </p>
-                  <p className="block">
-                    وَجَعَلَ {islamicText.blessingQuote.arabic.split("وَجَعَلَ")[1].trim()}
-                  </p>
-                </>
-              ) : (
-                <p className="block">{islamicText.blessingQuote.arabic}</p>
-              )}
-            </div>
-
-            <p className="font-cormorant italic text-base sm:text-lg md:text-xl text-[#5F5A52] leading-[1.8] sm:leading-[1.9] max-w-2xl mx-auto mt-6 sm:mt-8 text-center text-balance">
-              “{islamicText.blessingQuote.translation}”
-            </p>
-          </FadeIn>
-        )}
       </div>
     </section>
   );

@@ -67,11 +67,6 @@ export const WEDDING_CONFIG = {
       translation: "May Allah bless you, and shower His blessings upon you, and bring you together in goodness.",
       reference: "Wedlock Dua • Sunan Abi Dawud [2130]"
     },
-    blessingQuote: {
-      arabic: "وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً",
-      translation: "And among His signs is that He created for you mates from among yourselves, that you may dwell in tranquility with them, and He has put love and mercy between your hearts.",
-      reference: "Surah Ar-Rum [30:21]"
-    },
     marriageQuotes: [
       {
         arabic: "بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
