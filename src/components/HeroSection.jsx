@@ -19,7 +19,7 @@ export default function HeroSection() {
   return (
     <section
       id="home"
-      className="relative min-h-[92vh] sm:min-h-screen w-full flex flex-col justify-between items-center text-center px-4 sm:px-6 py-8 sm:py-14 md:py-20 overflow-hidden text-white"
+      className="hero-viewport relative w-full flex flex-col justify-between items-center text-center px-4 sm:px-6 pt-8 pb-9 sm:pt-14 sm:pb-11 md:pt-16 md:pb-12 overflow-hidden text-white"
     >
       <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none" aria-hidden="true">
         <img
@@ -78,19 +78,19 @@ export default function HeroSection() {
         </FadeIn>
       </div>
 
-      <FadeIn delay={650} className="relative z-20 pt-6 pb-2 sm:pt-8 sm:pb-4 flex flex-col items-center">
+      <div className="relative z-20 pt-6 flex flex-col items-center animate-fade-in">
         <button
           onClick={handleScrollDown}
           type="button"
           aria-label="Scroll down to invitation"
-          className="group flex flex-col items-center gap-1.5 px-6 py-2.5 rounded-full bg-black/50 hover:bg-black/80 active:bg-black/90 backdrop-blur-md border border-white/25 hover:border-[#b89b63] shadow-lg hover:shadow-[#b89b63]/30 transition-all duration-300 hover:scale-105 active:scale-95 cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#b89b63]/50"
+          className="group flex flex-col items-center gap-1.5 px-8 py-3 sm:px-9 sm:py-3.5 rounded-full bg-black/40 hover:bg-black/70 active:bg-black/85 backdrop-blur-md border border-white/25 hover:border-[#b89b63] shadow-lg hover:shadow-[#b89b63]/25 transition-all duration-300 hover:scale-105 active:scale-95 cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#b89b63]/50"
         >
-          <span className="font-sans text-[10px] sm:text-xs tracking-[0.25em] uppercase font-semibold text-white/90 group-hover:text-[#b89b63] transition-colors duration-200">
+          <span className="font-sans text-[11px] sm:text-xs tracking-[0.26em] uppercase font-medium text-white/95 group-hover:text-[#b89b63] transition-colors duration-200">
             Scroll Down
           </span>
-          <ChevronDown className="w-4 h-4 text-[#b89b63] group-hover:text-white transition-all duration-200 animate-bounce group-hover:animate-none" />
+          <ChevronDown className="w-4 h-4 text-white/80 group-hover:text-[#b89b63] transition-all duration-200 animate-bounce-slow group-hover:animate-none group-hover:translate-y-0.5" />
         </button>
-      </FadeIn>
+      </div>
     </section>
   );
 }

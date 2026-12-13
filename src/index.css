@@ -15,6 +15,11 @@
   }
 }
 
+.hero-viewport {
+  min-height: calc(100vh - 57px);
+  min-height: calc(100dvh - 57px);
+}
+
 /* Animations */
 @keyframes bounceSlow {
   0%, 100% { transform: translateY(0); }
